@@ -1,11 +1,12 @@
-![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/reward.svg)
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 # Starlight Runway — Full 3D Flight
 
-An original flight game for the make.fun bounty "Make the best flight game"
-(https://make.fun/bounty/best-flight-game-20261219-1200).
+An original flight game for the make.fun bounty "Make the best flight game".
+
+[Make the best flight game bounty on make.fun](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 A true 3D jet over a dusk archipelago, rendered with Three.js (MIT, inlined
 into the single HTML file — no network, no build step, no external assets):
