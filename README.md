@@ -1,3 +1,7 @@
+![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/nko454168-hash/starlight-runway/reward.svg)
+
 # Starlight Runway — Full 3D Flight
 
 An original flight game for the make.fun bounty "Make the best flight game"
